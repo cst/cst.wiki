@@ -1,4 +1,4 @@
-- **sourceType**: Indicate the mode the code should be parsed in. 
+- **sourceType**: Indicate the mode the code should be parsed in
 
     Type: `String`
 
@@ -13,19 +13,19 @@
 
     Default: `true`
 
-- **allowHashBang**: Like `#!/usr/bin/env node` 
+- **allowHashBang**: See https://en.wikipedia.org/wiki/Shebang_(Unix) i.e. `#!/usr/bin/env node` 
 
     Type: `Boolean`
 
     Default: `true`
 
-- **ecmaVersion**: JavaScript version, 
+- **ecmaVersion**: JavaScript version
 
     Type: `Number`
 
     Default: `Infinity`
 
-- **experimentalFeatures**: Enabled features, 
+- **experimentalFeatures**: Enabled features
 
     Type: `Object`
 
@@ -45,7 +45,7 @@
     }
     ```
 
-- **languageExtensions**: Non-standardized JavaScript features, 
+- **languageExtensions**: Non-standardized JavaScript features
 
     Type: `Object`
 
@@ -64,5 +64,5 @@ import {Parser} from 'cst';
 
 new Parser({
   strictMode: false
-})
+});
 ```
