@@ -1,15 +1,22 @@
 - **sourceType**: Indicate the mode the code should be parsed in. 
+
 Type: `String`
-Values: `"script"`, `"module"`.
+
+Values: `"script"`, `"module"`
+
 Default: `"module"`
 
 - **strictMode**: Parse in the strict mode
+
 Type: `Boolean`
+
 Default: `true`
 
 - **allowHashBang**: Like `#!/usr/bin/env node` 
+
 Type: `Boolean`
-default: `true`
+
+Default: `true`
 
 - **ecmaVersion**: JavaScript version, 
 Type: `Number`
