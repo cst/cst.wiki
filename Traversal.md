@@ -23,7 +23,7 @@ tree.selectTokensByType('Punctuator').forEach(token => {
 ;
 ```
 
-### Select Tokens by Type
+### Select Tokens by Value
 ```js
 import {Parser} from 'cst';
 
@@ -34,7 +34,7 @@ const parser = new Parser();
 
 const tree = parser.parse(code);
 
-// Get all left parentheses
+// Get all left parentheses (which is only one :-)
 tree.selectTokensByValue('(').forEach(token => {
   console.log(token.value);
 });
