@@ -6,6 +6,7 @@ Values: `"script"`, `"module"`
 
 Default: `"module"`
 
+
 - **strictMode**: Parse in the strict mode
 
 Type: `Boolean`
