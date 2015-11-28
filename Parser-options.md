@@ -1,5 +1,3 @@
-## `Parser` options
-
 - **sourceType**: Indicate the mode the code should be parsed in. 
 Type: `String`
 Values: `"script"`, `"module"`.
