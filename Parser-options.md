@@ -55,9 +55,8 @@
         jsx: true,
         flow: true
     }
-
-    Possible properties include `jsx`, `flow`, [`gritDirectives`](https://www.chromium.org/developers/web-development-style-guide), [`appleInstrumentationDirectives`](https://developer.apple.com/library/watchos/documentation/DeveloperTools/Conceptual/InstrumentsUserGuide/UIAutomation.html)
     ```
+    Possible properties include `jsx`, `flow`, [`gritDirectives`](https://www.chromium.org/developers/web-development-style-guide), [`appleInstrumentationDirectives`](https://developer.apple.com/library/watchos/documentation/DeveloperTools/Conceptual/InstrumentsUserGuide/UIAutomation.html)
 
 ### Example
 
