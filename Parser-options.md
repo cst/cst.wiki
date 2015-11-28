@@ -20,11 +20,15 @@ Type: `Boolean`
 Default: `true`
 
 - **ecmaVersion**: JavaScript version, 
+
 Type: `Number`
+
 Default: `Infinity`
 
 - **experimentalFeatures**: Enabled features, 
+
 Type: `Object`
+
 Default:
 ```js
 {
@@ -42,14 +46,16 @@ Default:
 ```
 
 - **languageExtensions**: Non-standardized JavaScript features, 
-Type: `Object`
-Default: 
-```js
-{
-    jsx: true,
-    flow: true
-}
-```
+
+    Type: `Object`
+
+    Default: 
+    ```js
+    {
+        jsx: true,
+        flow: true
+    }
+    ```
 
 ### Example
 
