@@ -26,14 +26,14 @@ tree.selectTokensByType('Punctuator').forEach(token => {
 ;
 ```
 
-### Select Tokens by Value
+### Select Tokens by Type and Value
 ```js
+
 // Get all left parentheses (which is only one :-)
-tree.selectTokensByValue('(').forEach(token => {
+tree.selectTokensByTypeAndValue('Punctuator', '(').forEach(token => {
   console.log(token.value);
 });
 
-```
 ```
 (
 ```
