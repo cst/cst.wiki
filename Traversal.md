@@ -33,7 +33,7 @@ tree.selectTokensByType('Punctuator').forEach(token => {
 tree.selectTokensByTypeAndValue('Punctuator', '(').forEach(token => {
   console.log(token.value);
 });
-
+```
 ```
 (
 ```
