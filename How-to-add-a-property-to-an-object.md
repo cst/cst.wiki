@@ -1,4 +1,4 @@
-It is kinda tough for moment - 
+Now it is kinda tough - 
 ```js
 import {Parser} from 'cst';
 import {Token} from 'cst';
@@ -10,9 +10,14 @@ let Identifier = types.Identifier;
 let code = `({a: b})`; // So called "Important line"!
 
 let program = new Parser().parse(code);
+
+// Now find the object
 let expression = program.body[0].expression;
+
+// Now find the "}"
 let parentheses = expression.lastChild;
 
+// Now add stuff after the "a: b"  
 expression.insertChildBefore(new Token('Punctuator', ','), parentheses);
 expression.insertChildBefore(new Token('Whitespace', ' '), parentheses);
 
@@ -20,7 +25,7 @@ expression.insertChildBefore(new Token('Whitespace', ' '), parentheses);
 
 // Now a complicated bit (which will be improved in the future)...
 
-// For every "Node" we need a special constructor,
+// Now for every "Node" we need a special constructor,
 // like "Property" or "Identifier".
 // 
 // And you need to pass array to them, since there might different length
@@ -35,6 +40,6 @@ let prop = new Property([
 ]);
 
 expression.insertChildBefore(prop, parentheses);
-console.log(program.sourceCode); // - ({a: b, c: d})
+console.log(program.sourceCode); // now - ({a: b, c: d})
 
 ```
