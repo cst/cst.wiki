@@ -6,7 +6,8 @@ import {types} from 'cst';
 
 let Property = types.Property;
 let Identifier = types.Identifier;
-let code = `({a: b})`;
+
+let code = `({a: b})`; // So called "Important line"!
 
 let program = new Parser().parse(code);
 let expression = program.body[0].expression;
