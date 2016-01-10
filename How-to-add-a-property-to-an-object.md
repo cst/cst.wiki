@@ -31,7 +31,7 @@ expression.insertChildBefore(new Token('Whitespace', ' '), parentheses);
 // And you need to pass array to them, since there might different length
 // of tokens in them.
 // 
-// Punctuators or whitespaces do not have to be so 
+// Punctuators or whitespaces do not have to be wrapped though -  
 let prop = new Property([
     new Identifier([new Token('Identifier', 'c')]),
     new Token('Punctuator', ':'),
