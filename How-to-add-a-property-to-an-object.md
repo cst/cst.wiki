@@ -14,7 +14,7 @@ let program = new Parser().parse(code);
 // Now find the object
 let expression = program.body[0].expression;
 
-// Now find the "}"
+// Now find the "}" inside the object
 let parentheses = expression.lastChild;
 
 // Now add stuff after the "a: b"  
