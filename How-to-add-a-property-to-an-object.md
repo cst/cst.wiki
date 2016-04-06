@@ -1,8 +1,6 @@
 Now it is kinda tough - 
 ```js
-import {Parser} from 'cst';
-import {Token} from 'cst';
-import {types} from 'cst';
+import {Parser, Token, types} from 'cst';
 
 let Property = types.Property;
 let Identifier = types.Identifier;
