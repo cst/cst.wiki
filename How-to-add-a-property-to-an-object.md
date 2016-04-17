@@ -38,6 +38,6 @@ let prop = new Property([
 ]);
 
 expression.insertChildBefore(prop, parentheses);
-console.log(program.sourceCode); // now - ({a: b, c: d})
+console.log(program.getSourceCode()); // now - ({a: b, c: d})
 
 ```
