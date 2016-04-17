@@ -2,7 +2,7 @@ Now it is kinda tough -
 ```js
 import {Parser, Token, types} from 'cst';
 
-let Property = types.Property;
+let Property = types.ObjectProperty;
 let Identifier = types.Identifier;
 
 let code = `({a: b})`; // So called "Important line"!
