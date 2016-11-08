@@ -17,20 +17,20 @@ let program = new cst.Parser().parse(code);
 
 // For any other cases http://astexplorer.net/ is very helpful (use "babylon6" parser)
 let VD = new VariableDeclaration([
-	new cst.Token('Keyword', 'var'),
-	new cst.Token('Whitespace', ' '),
+	new Token('Keyword', 'var'),
+	new Token('Whitespace', ' '),
     new VariableDeclarator([
 		new Identifier([
-			new cst.Token('Identifier', 'a'),
+			new Token('Identifier', 'a'),
 		]),
-		new cst.Token('Whitespace', ' '),
-		new cst.Token('Punctuator', '='),
-		new cst.Token('Whitespace', ' '),
+		new Token('Whitespace', ' '),
+		new Token('Punctuator', '='),
+		new Token('Whitespace', ' '),
 		new NumericLiteral([
-			new cst.Token('Numeric', '1')
+			new Token('Numeric', '1')
 		]),
 	]),
-	new cst.Token('Whitespace', '\n'),
+	new Token('Whitespace', '\n'),
 ]);
 
 program.prependChild(VD)
