@@ -20,13 +20,17 @@ let program = new cst.Parser().parse(code);
 let VD = new VariableDeclaration([
 	new Token('Keyword', 'var'),
 	new Token('Whitespace', ' '),
+
     new VariableDeclarator([
 		new Identifier([
 			new Token('Identifier', 'a'),
 		]),
+
 		new Token('Whitespace', ' '),
 		new Token('Punctuator', '='),
 		new Token('Whitespace', ' '),
+
+		// Yeah, a bit convoluted but that's is what we have in original babylon AST
 		new NumericLiteral([
 			new Token('Numeric', '1')
 		]),
@@ -43,4 +47,5 @@ var a = 1
 var b = 2
 var c = 3
 */
+
 ```
